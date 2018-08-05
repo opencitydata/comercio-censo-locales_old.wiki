@@ -13,8 +13,8 @@
 * Ontología (OWL)
 
 ***
-## Glosario
-
-***
 ## Mantenimiento
 * [Gestión de Issues](https://github.com/opencitydata/comercio-censo-locales/wiki/Gestión-de-issues)
+
+***
+## Glosario
