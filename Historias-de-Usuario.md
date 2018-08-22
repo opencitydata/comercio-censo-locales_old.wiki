@@ -1,7 +1,7 @@
 En esta sección se recopilan las Historias de Usuario generadas a partir de los Casos de Uso identificados previamente.
 
 Caso de Uso | Historia de Usuario
-:----------: | --
+:------------: | --
 1 | Como comerciante/empresa necesito información acerca de los locales comerciales que cuentan con una licencia vigente en cierta zona de la ciudad para saber qué actividades comerciales se realizan en ese determinado lugar.
 1 | Como comerciante/empresa me interesa saber para determinada sección de una actividad comercial cuáles son los locales en las que se está efectuando y su ubicación con la finalidad de guiar mi decisión acerca de la idea de negocio que tengo en mente.
 1 | Como comerciante/empresa necesito conocer el histórico de actividades comerciales que se realizaron en un local en concreto para analizar qué negocios se han llevado a cabo en ese lugar 
