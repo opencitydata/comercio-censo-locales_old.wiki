@@ -1,5 +1,5 @@
 ### Descripción
-Analizar las características de los locales comerciales vacíos es una actividad importante a la hora de decidir si conviene o no disponer de ellos. Varios factores se ven involucrados en la decisión final del interesado, sin embargo en este caso de uso se recopilan aquellos detalles más relevantes de los locales.
+Analizar las características de los locales comerciales vacíos es una actividad importante a la hora de decidir si conviene o no disponer de ellos. Varios factores se ven involucrados en la decisión final del interesado, sin embargo en este caso de uso se recopilan las interacciones que proveen detalles concretos de los locales.
 
 ### Actores
 Agencia inmoviliaria, comerciante, empresa
