@@ -1,5 +1,5 @@
 ### Descripción
-La decisión de inicio de un negocio debe ser analizada proligiosamente antes de empezar cualquier actividad comercial. Para ello los estudios de mercado son fundamentales a la hora de determinar si el producto o servicio será atractivo a los consumidores y en qué lugar tendría mayor impacto. Varios factores son tomados en cuenta al momento de realizar este tipo de estudios, sin embargo, en este caso de uso se aborda la situación en la que un comerciante o empresa requiera obtener datos relacionados con los locales comerciales, las actividades que se realizan en ellos y las licencias otorgadas.
+La decisión de inicio de un negocio debe ser analizada minuciosamente antes de empezar cualquier actividad comercial. Para ello los estudios de mercado son fundamentales a la hora de determinar si el producto o servicio será atractivo a los consumidores y en qué lugar tendría mayor impacto. Varios factores son tomados en cuenta al momento de realizar este tipo de estudios, sin embargo, en este caso de uso se aborda la situación en la que un comerciante o empresa requiera obtener datos relacionados con los locales comerciales, las actividades que se realizan en ellos y las licencias otorgadas.
 
 ### Actores
 Comerciante, Empresa
